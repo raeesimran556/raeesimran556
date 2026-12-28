@@ -31,7 +31,7 @@ My ambition is to become a technology-driven entrepreneur who transforms innovat
 | Organization | Role | Focus |
 |:---|:---|:---|
 | **MELVUO** | Founder | Digital marketing, software development and brand growth |
-| **Canyon Entertainment Group** | Remote Intern | Digital marketing, web development and audience engagement |
+| **Canyon Entertainment Group** | Remote Intern(Ontario Canada) | Digital marketing, web development and audience engagement |
 | **Riphah International University** | Software Engineering Student | Software development, AI and emerging technologies |
 | **Open Source** | Contributor & Enthusiast | AI-driven tools, documentation, testing and software improvement |
 
