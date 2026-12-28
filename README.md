@@ -101,7 +101,7 @@ I believe that great software is not just about writing code — it is about und
 
 ### Canyon Entertainment Group
 
-**Remote Intern | Technology & Digital Marketing**
+**Remote Intern(Ontario Canada) | Technology & Digital Marketing**
 
 Exploring the intersection of software development, digital marketing, audience engagement, and digital experiences within the entertainment industry.
 
