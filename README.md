@@ -133,11 +133,6 @@ An AI-powered computer vision system exploring real-time object detection, track
 
 `Computer Vision` `Python` `YOLO` `Edge Computing`
 
-### CRM & ERP Solutions
-
-Exploring comprehensive business management platforms that integrate customer relationship management, inventory, marketing, automation, and operational workflows.
-
-`Enterprise Software` `CRM` `ERPNext` `Business Automation`
 
 [View all repositories](https://github.com/raeesimran556?tab=repositories)
 
